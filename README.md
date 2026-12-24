@@ -18,25 +18,9 @@ For what I build now, see [Quiz Night](https://github.com/ardattoprak/quiz-night
 
 ### Screenshots
 
-**Art Book**
-
-<img src="https://user-images.githubusercontent.com/113794954/202554475-2ff4d320-ac5a-4a6a-a603-38aa371b6a16.png" height="260" alt="ArtBook screenshot 1"> <img src="https://user-images.githubusercontent.com/113794954/202554483-1485fab7-9681-4391-b826-5e4ecc6028a1.png" height="260" alt="ArtBook screenshot 2">
-
-**Emoji Table**
-
-<img src="https://user-images.githubusercontent.com/113794954/213492984-2e1cc035-fd1a-4a3e-ba54-5728952729e5.png" height="260" alt="EmojiTable screenshot 1"> <img src="https://user-images.githubusercontent.com/113794954/213492974-c3872c55-6141-49e7-8e46-fc7c8ab4de9a.png" height="260" alt="EmojiTable screenshot 2">
-
-**Apple Pie**
-
-<img src="https://user-images.githubusercontent.com/113794954/205114112-49f35a9f-ff8a-45b2-b58f-bd49ebdb82db.png" height="260" alt="ApplePie screenshot 1"> <img src="https://user-images.githubusercontent.com/113794954/205114137-92ae5582-4e08-4652-888b-5892e1394b9f.png" height="260" alt="ApplePie screenshot 2">
-
-**System View Controllers**
-
-<img src="https://user-images.githubusercontent.com/113794954/213495342-7b28ef21-a137-4bfd-b7db-a76458dfc61f.png" height="260" alt="SystemViewControllers screenshot 1"> <img src="https://user-images.githubusercontent.com/113794954/213494972-0b7c8c09-4f5b-44bb-90f8-3a73c4faa82c.png" height="260" alt="SystemViewControllers screenshot 2">
-
-**Simpsons Book**
-
-<img src="https://user-images.githubusercontent.com/113794954/213795354-30eaecae-c251-44f3-81d8-07e7dd945a81.png" height="260" alt="SimpsonsBook screenshot 1"> <img src="https://user-images.githubusercontent.com/113794954/213795370-739bddf6-4e11-464d-b46a-6562875d2344.png" height="260" alt="SimpsonsBook screenshot 2">
+| Art Book | Emoji Table | Apple Pie | System View Controllers | Simpsons Book |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="https://user-images.githubusercontent.com/113794954/202554475-2ff4d320-ac5a-4a6a-a603-38aa371b6a16.png" height="260" alt="ArtBook screenshot 1"> | <img src="https://user-images.githubusercontent.com/113794954/213492984-2e1cc035-fd1a-4a3e-ba54-5728952729e5.png" height="260" alt="EmojiTable screenshot 1"> | <img src="https://user-images.githubusercontent.com/113794954/205114137-92ae5582-4e08-4652-888b-5892e1394b9f.png" height="260" alt="ApplePie screenshot 2"> | <img src="https://user-images.githubusercontent.com/113794954/213494972-0b7c8c09-4f5b-44bb-90f8-3a73c4faa82c.png" height="260" alt="SystemViewControllers screenshot 2"> | <img src="https://user-images.githubusercontent.com/113794954/213795370-739bddf6-4e11-464d-b46a-6562875d2344.png" height="260" alt="SimpsonsBook screenshot 2"> |
 
 ## Java
 
