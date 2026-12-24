@@ -1,4 +1,4 @@
-# ApplePie-Swift
+# Apple Pie
 Apple Pie is a word guessing game, similar to hangman, that's more kid friendly
 
 

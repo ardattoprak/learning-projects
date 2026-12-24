@@ -1,4 +1,4 @@
-# EmojiTableView2-Swift
+# Emoji Table
 TableView practice by designing our own cell.
 
 <p float="left">

@@ -1,4 +1,4 @@
-# ArtBookProject-Swift
+# Art Book
 A simple application where I can save photos of artworks, year , artists and artwork names.
 
 

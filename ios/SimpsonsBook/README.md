@@ -1,4 +1,4 @@
-# SimpsonsBook-Swift
+# Simpsons Book
 An application where I save Simpson family members and their occupation
 
 
